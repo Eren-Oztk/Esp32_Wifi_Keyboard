@@ -33,9 +33,26 @@ ESP32 kendi Wi-Fi ağınıza bağlanarak küçük bir web sunucusu başlatır. A
 | Bileşen | Detay |
 |---|---|
 | Mikrodenetleyici | ESP32 (herhangi bir varyant) |
-| Ekran | SSD1306 OLED 128×64 (I2C, 0x3D) |
-| Bağlantı | SDA → GPIO 21, SCL → GPIO 22 |
+| Ekran | SSD1306 OLED 128×64 (I2C, adres 0x3D) |
 | Güç | USB veya 3.3V |
+
+### Bağlantı Pin Şeması
+
+```
+SSD1306 OLED          ESP32
+─────────────────────────────
+VCC  ────────────────  3.3V
+GND  ────────────────  GND
+SDA  ────────────────  GPIO 21
+SCL  ────────────────  GPIO 22
+```
+
+| OLED Pin | ESP32 Pin | Açıklama |
+|---|---|---|
+| VCC | 3.3V | Güç |
+| GND | GND | Toprak |
+| SDA | GPIO 21 | I2C Veri |
+| SCL | GPIO 22 | I2C Saat |
 
 ## Kurulum
 
