@@ -1,0 +1,28 @@
+# Secrets
+secrets.h
+.env
+.env.local
+credentials.h
+config.local.*
+*.key
+*.pem
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Arduino/ESP32 Build
+build/
+.pio/
+*.ino.elf
+*.ino.hex
+.pioenvs/
