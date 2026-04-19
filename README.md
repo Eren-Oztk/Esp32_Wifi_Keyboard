@@ -6,9 +6,9 @@
 
 <br>
 
-[![Live Demo](https://img.shields.io/badge/🌐_Canlı_Demo-GitHub_Pages-1f6feb?style=for-the-badge)](https://eren-oztk.github.io/wifi-keyboard)
-[![Language](https://img.shields.io/badge/C++-100%25-00599C?style=for-the-badge&logo=cplusplus)](https://github.com/Eren-Oztk/wifi-keyboard)
-[![Platform](https://img.shields.io/badge/ESP32-Arduino-red?style=for-the-badge)](https://github.com/Eren-Oztk/wifi-keyboard)
+[![Live Demo](https://img.shields.io/badge/🌐_Canlı_Demo-GitHub_Pages-1f6feb?style=for-the-badge)](https://eren-oztk.github.io/Esp32_Wifi_Keyboard)
+[![Language](https://img.shields.io/badge/C++-100%25-00599C?style=for-the-badge&logo=cplusplus)](https://github.com/Eren-Oztk/Esp32_Wifi_Keyboard)
+[![Platform](https://img.shields.io/badge/ESP32-Arduino-red?style=for-the-badge)](https://github.com/Eren-Oztk/Esp32_Wifi_Keyboard)
 
 </div>
 
@@ -41,7 +41,7 @@ ESP32 kendi Wi-Fi ağınıza bağlanarak küçük bir web sunucusu başlatır. A
 
 ```bash
 # 1. Repoyu klonla
-git clone https://github.com/Eren-Oztk/wifi-keyboard.git
+git clone https://github.com/Eren-Oztk/Esp32_Wifi_Keyboard.git
 
 # 2. secrets.h oluştur
 cp secrets.example.h secrets.h
