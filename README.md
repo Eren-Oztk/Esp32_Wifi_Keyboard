@@ -87,4 +87,4 @@ cp secrets.example.h secrets.h
 
 ## Lisans
 
-MIT © 2026 Eren Öztürk
+MIT © 2026 Eren Özatak
